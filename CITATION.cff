@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: "The reference for this software is the published paper in preferred-citation."
+type: software
+title: "PP-GWAS: Privacy Preserving Multi-Site Genome-wide Association Studies"
+abstract: >-
+  PP-GWAS (Privacy Preserving Multi-Site Genome-wide Association Studies, Nature
+  Communications 2025) runs multi-site GWAS without pooling genotypes, using
+  randomized encoding, at twice the computational speed of comparable methods.
+  This repository is the official code for the paper.
+authors:
+  - family-names: Swaminathan
+    given-names: Arjhun
+    orcid: "https://orcid.org/0009-0004-3223-4538"
+  - family-names: Hannemann
+    given-names: Anika
+  - family-names: Ünal
+    given-names: Ali Burak
+  - family-names: Pfeifer
+    given-names: Nico
+  - family-names: Akgün
+    given-names: Mete
+version: v1.0
+date-released: 2025-11-11
+doi: 10.5281/zenodo.17580283
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.17580282
+    description: "Zenodo concept DOI, all versions of the code"
+  - type: doi
+    value: 10.5281/zenodo.17580283
+    description: "Zenodo version DOI, v1.0"
+  - type: doi
+    value: 10.1038/s41467-025-66771-z
+    description: "The published paper (Nature Communications 16, 11030, 2025)"
+repository-code: "https://github.com/mdppml/PP-GWAS"
+url: "https://www.nature.com/articles/s41467-025-66771-z"
+license: MIT
+keywords:
+  - GWAS
+  - genome-wide association study
+  - privacy-preserving
+  - secure GWAS
+  - multi-site
+  - federated analysis
+  - randomized encoding
+  - REGENIE
+  - ridge regression
+  - linear mixed model
+preferred-citation:
+  type: article
+  title: "PP-GWAS: Privacy Preserving Multi-Site Genome-wide Association Studies"
+  authors:
+    - family-names: Swaminathan
+      given-names: Arjhun
+      orcid: "https://orcid.org/0009-0004-3223-4538"
+    - family-names: Hannemann
+      given-names: Anika
+    - family-names: Ünal
+      given-names: Ali Burak
+    - family-names: Pfeifer
+      given-names: Nico
+    - family-names: Akgün
+      given-names: Mete
+  journal: "Nature Communications"
+  volume: 16
+  # Article number 11030; CFF 1.2.0 has no article-number key, so it goes in start.
+  start: 11030
+  year: 2025
+  month: 12
+  date-published: 2025-12-09
+  doi: 10.1038/s41467-025-66771-z
+  url: "https://www.nature.com/articles/s41467-025-66771-z"
+  repository-code: "https://github.com/mdppml/PP-GWAS"
+  identifiers:
+    - type: other
+      value: "arXiv:2410.08122"
+      description: "arXiv preprint, https://arxiv.org/abs/2410.08122"
+    - type: other
+      value: "PMID:41365878"
+      description: "PubMed"
+    - type: other
+      value: "PMC12695980"
+      description: "PubMed Central"

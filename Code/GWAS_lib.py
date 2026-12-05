@@ -1,3 +1,17 @@
+"""PP-GWAS: Privacy Preserving Multi-Site Genome-wide Association Studies.
+
+PP-GWAS (Privacy Preserving Multi-Site Genome-wide Association Studies, Nature Communications 2025) runs multi-site GWAS without pooling genotypes, using randomized encoding, at twice the computational speed of comparable methods. This module holds the shared routines that the server and the client sites import: loading genotype blocks, generating the randomized-encoding and masking matrices, and quality-control helpers. The distributed stacked ridge regression on a linear mixed model, for quantitative phenotypes, runs in server.py and client.py.
+
+Paper:   Arjhun Swaminathan, Anika Hannemann, Ali Burak Ünal, Nico Pfeifer,
+         Mete Akgün, "PP-GWAS: Privacy Preserving Multi-Site Genome-wide
+         Association Studies", Nature Communications 16, 11030 (2025).
+DOI:     10.1038/s41467-025-66771-z
+arXiv:   2410.08122
+Code:    https://github.com/mdppml/PP-GWAS (MIT License)
+Archive: https://doi.org/10.5281/zenodo.17580282 (all versions)
+
+Threat model: all-but-one semi-honest adversary setting with one helper party.
+"""
 import numpy as np
 from scipy.sparse import csr_matrix, vstack, hstack, save_npz, issparse, load_npz
 import gc
